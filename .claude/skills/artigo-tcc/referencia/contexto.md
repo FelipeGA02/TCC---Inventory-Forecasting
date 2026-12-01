@@ -1,5 +1,23 @@
 # Contexto do artigo e fatos consolidados
 
+## Estado em 01/12/2026 (vale sobre as seções abaixo)
+
+- **Saiu do `Final - Corrigido` o que o trabalho não usou** (`exemplos/sem_nao_usados_2026-12-01/`):
+  o **Prophet** (parágrafo da 5.7, linha do Quadro 1 e a referência TAYLOR; LETHAM — 23
+  referências agora), o **seaborn** e o **scikit-learn** da 6.3 d) (nenhum é importado no
+  repositório; o item ficou "statsmodels, scipy e matplotlib") e o **MUI** da 6.3 c) e do
+  Quadro 5 (o painel usa Radix UI: `@mui` tem 0 ocorrências em `app-react/src`). Decisão do
+  usuário (01/12): **Croston, Syntetos e Boylan (2005) e Teunter et al. ficam** na 5.3, como
+  alternativa da literatura para as séries esporádicas que o sistema não modela.
+- Depois da edição, o Word repaginou (91 páginas, as mesmas): sumário e listas estáticas de
+  figuras, quadros e tabelas conferidos contra o PDF, sem divergência; todas as remissões
+  (Seção, Capítulo, Figura, Quadro, Tabela) apontam para algo que existe; as 23 referências
+  estão citadas e em ordem alfabética. O PDF `Final - Corrigido.pdf` foi regerado.
+- **Armadilha**: nas listas "a)…" da 6.3 a letra é um run literal seguido de um run `<w:tab/>`.
+  `set_text` apaga esse tab e gruda "c)frameworks". Troque run a run (`troca_run` do script).
+- **Pendência**: Ljung-Box (11.6) e Shapiro-Wilk (6.6) continuam sem fonte. Candidatas em
+  `docs/project/verificacao_referencias_TCC2.md` §3, não conferidas.
+
 ## Estado em 23/11/2026 (vale sobre as seções abaixo)
 
 - **Conferência da planilha** (código: `backend/domain/etl/tratamentos.py`, `ImportarPlanilha.tsx`): cada

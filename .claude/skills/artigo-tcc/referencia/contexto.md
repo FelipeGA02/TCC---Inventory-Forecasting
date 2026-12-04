@@ -1,5 +1,16 @@
 # Contexto do artigo e fatos consolidados
 
+## Estado em 03/12/2026 (vale sobre as seções abaixo)
+
+- **Atualização de produção (ADR-024 — Azure Container Apps)** no `TCC2 - Relatorio Tecnico - Final - Corrigido.docx` (e `.pdf` regerado):
+  - Seções 6.6, Quadro 5 (8.7), 10.1.3, 10.3, 10.4 c), Quadro 6 e texto da 11.2 (`RF03` e `RNF03` passaram para **Atendido** → 15 atendidos e 2 parciais) e 11.8 atualizados para refletir a API no Azure Container Apps com treinamento sob demanda em contêiner dedicado acionado pelo botão da interface.
+- **Remoções e ajustes no Relatório (`Final - Corrigido`) e no Artigo (`Modelo Dom Helder`)**:
+  - Removida a frase sobre a suíte de ponta a ponta (39 testes) não concluída (11.3);
+  - Removidas todas as menções ao defeito de nota repetida/duplicidade na mesma planilha (Relatório: 11.3, 11.8 e Cap. 12 a); Artigo: 4.6);
+  - Removidas as frases sobre "resultados não diretamente comparáveis" e "indicadores levemente otimistas" (Relatório: 11.8; Artigo: 4.7);
+  - Alterado o trecho do catálogo na Seção 11.8: a modelagem separada de um mesmo produto em unidades distintas (Jardim Canadá e Itabirito) passou a ser apresentada como comportamento intencional e alinhado ao objetivo do trabalho.
+- **Repaginação no Word (91 páginas no Relatório, 20 páginas no Artigo)**: sumário atualizado pelo Word e 6 páginas ajustadas nas listas estáticas de figuras/quadros/tabelas (`Figura 14` e `15`: 91 → 90; `Quadro 8`: 65 → 64; `Tabela 1`: 53 → 52; `Tabela 2`: 54 → 53; `Tabela 3`: 56 → 55), com zero divergência frente ao PDF final.
+
 ## Estado em 01/12/2026 (vale sobre as seções abaixo)
 
 - **Saiu do `Final - Corrigido` o que o trabalho não usou** (`exemplos/sem_nao_usados_2026-12-01/`):
